@@ -9,10 +9,10 @@ import { pageMeta } from "@/lib/seo";
 export async function generateMetadata() {
   const lang = await getLang();
   return pageMeta(lang, {
-    title: { en: "About Shakya", zh: "关于 Shakya" },
+    title: { en: "About Shakya Pranamya", zh: "关于 Shakya Pranamya" },
     description: {
-      en: "Pranamyya Shakya (唐仲禹) is an AI product manager and fintech builder in China, connecting enterprise AI with international markets.",
-      zh: "Pranamyya Shakya（唐仲禹）是常驻中国的 AI 产品经理与金融科技构建者，连接企业级 AI 与海外市场。",
+      en: "Shakya Pranamya (唐仲禹) is an AI product manager based in Beijing, connecting enterprise AI with international markets.",
+      zh: "Shakya Pranamya（唐仲禹）是常驻北京的 AI 产品经理与金融科技构建者，连接企业级 AI 与海外市场。",
     },
   });
 }

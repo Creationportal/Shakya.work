@@ -69,13 +69,13 @@ export interface SiteSettings {
 
 export const DEFAULT_SETTINGS: SiteSettings = {
   site: {
-    name: "shakya",
+    name: "Shakya Pranamya",
     nameZh: "Shakya 唐仲禹",
     tagline: "Fintech · AI · China",
     taglineZh: "金融科技 · 人工智能 · 中国",
     metaTitle: "Shakya.work",
     metaDescription:
-      "Shakya — Fintech & AI product management, technical and ecosystem expertise with China know-how. AI projects you can use, an interactive CV, and a private portal for recruiters and clients.",
+      "Shakya Pranamya — AI Product Manager based in Beijing. Fintech & AI product management, technical and ecosystem expertise with China know-how. AI projects you can use, an interactive CV, and a private portal for recruiters and clients.",
   },
   design: {
     accent: "#7c3aed",
@@ -90,16 +90,16 @@ export const DEFAULT_SETTINGS: SiteSettings = {
   },
   home: {
     heroTitle: {
-      en: "Product portfolio — fintech, AI agents, search & automation.",
-      zh: "产品作品集 — 金融科技、AI 智能体、搜索与自动化。",
+      en: "Shakya Pranamya — AI Product Manager in Beijing.",
+      zh: "Shakya Pranamya（唐仲禹）— 北京 AI 产品经理。",
     },
     heroBody: {
-      en: "Real-world systems across fintech, enterprise search and agent workflows — built for production, designed for people.",
-      zh: "横跨金融科技、企业搜索与智能体工作流的实战系统 — 为生产环境而构建，为真实用户而设计。",
+      en: "AI Product Manager based in Beijing, building real-world systems across fintech, enterprise search and agent workflows — built for production, designed for people.",
+      zh: "常驻北京的 AI 产品经理，打造横跨金融科技、企业搜索与智能体工作流的实战系统 — 为生产环境而构建，为真实用户而设计。",
     },
     summaryTitle: {
-      en: "Fintech & AI product management, with China know-how.",
-      zh: "金融科技与 AI 产品管理，兼具中国经验。",
+      en: "AI product management in Beijing, with fintech and China know-how.",
+      zh: "北京 AI 产品管理，兼具金融科技与中国经验。",
     },
     orbLabel: {
       en: "POINTER-REACTIVE · DRAG TO ORBIT",

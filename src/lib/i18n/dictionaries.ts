@@ -20,7 +20,7 @@ export const en: I18nDictionary = {
     toggleLanguage: "Switch language",
   },
   footer: {
-    rights: "© {year} Shakya. All rights reserved.",
+    rights: "© {year} Shakya Pranamya. All rights reserved.",
     privacy: "Privacy",
     terms: "Terms",
     accessibility: "Accessibility",
@@ -31,13 +31,13 @@ export const en: I18nDictionary = {
     toggle: "Toggle dark mode",
   },
   home: {
-    heroEyebrow: "Fintech · AI · China",
-    heroTitle: "Product portfolio — fintech, AI agents, search & automation.",
+    heroEyebrow: "Shakya Pranamya · AI Product Manager · Beijing",
+    heroTitle: "Shakya Pranamya — AI Product Manager in Beijing.",
     heroBody:
-      "Real-world systems across fintech, enterprise search and agent workflows — built for production, designed for people.",
+      "AI Product Manager based in Beijing, building real-world systems across fintech, enterprise search and agent workflows — built for production, designed for people.",
     viewProjects: "View projects",
     letsTalk: "Let's talk",
-    heroMeta: "Fintech PM · AI PM · China know-how · Ecosystem",
+    heroMeta: "AI Product Manager · Beijing · Fintech · AI",
     scrollHint: "Scroll to explore",
     summaryEyebrow: "Professional summary",
     summaryTitle: "Fintech & AI product management, with China know-how.",
@@ -52,12 +52,12 @@ export const en: I18nDictionary = {
       "Operating and partnering in the China ecosystem — market nuance, local stack, go-to-market.",
     projectsEyebrow: "Featured project",
     projectsTitle: "Selected work",
-    caseStudy: "Case study",
+    caseStudy: "View projects",
     orbLabel: "POINTER-REACTIVE · DRAG TO ORBIT",
   },
   about: {
     eyebrow: "Who I Am",
-    title: "About Shakya",
+    title: "About Shakya Pranamya",
     description:
       "A short, honest account of who I am, what drives me, and how I work.",
     contentTitle: "Content coming soon.",
@@ -66,7 +66,7 @@ export const en: I18nDictionary = {
     vaultLink: "Access the Ideas Vault (private)",
     settingsLink: "Site settings",
     introP1:
-      "Shakya, a product manager working at the intersection of technology, AI, and international markets, with experience working across China and global teams. My background combines software engineering and product management, with a focus on turning complex business needs into practical products, strategies, and solutions. I’m particularly interested in how emerging technologies can create meaningful business value and how products can be built and scaled across different markets and ecosystems.",
+      "Shakya Pranamya, an AI product manager based in Beijing, working at the intersection of technology, AI, and international markets, with experience working across China and global teams. My background combines software engineering and product management, with a focus on turning complex business needs into practical products, strategies, and solutions. I’m particularly interested in how emerging technologies can create meaningful business value and how products can be built and scaled across different markets and ecosystems.",
     viewResume: "View Resume",
     viewProjects: "View Projects",
     achievementsEyebrow: "Achievements",
@@ -152,7 +152,7 @@ export const en: I18nDictionary = {
     getInTouch: "Get in touch",
     tradingTitle: "Unified Trading Analysis",
     tradingBody:
-      "A TradingView-style platform that aggregates market feeds and runs MACD + RSI analysis.",
+      "A TradingView-style prototype that runs MACD + RSI analysis on locally simulated market data — no live feed.",
     openTrading: "Open trading desk",
     exploreScreenshot: "Click screenshot to explore",
     closePreview: "Close preview",
@@ -252,7 +252,7 @@ export const en: I18nDictionary = {
     tradingLabel: "trading",
     tradingTitle: "Unified Trading Analysis",
     tradingBody:
-      "A TradingView-style platform that aggregates market feeds and runs MACD + RSI analysis.",
+      "A TradingView-style prototype that runs MACD + RSI analysis on locally simulated market data — no live feed.",
     moreSoon: "More ideas coming soon.",
     agentFlowTitle: "Agent operation flow",
     agentFlowBody: "Visualize how agents spend effort over time — a snaking Operation Sequence and a live fleet output budget.",
@@ -627,7 +627,7 @@ export const zh: I18nDictionary = {
     toggleLanguage: "切换语言",
   },
   footer: {
-    rights: "© {year} Shakya 唐仲禹。保留所有权利。",
+    rights: "© {year} Shakya Pranamya（唐仲禹）。保留所有权利。",
     privacy: "隐私政策",
     terms: "使用条款",
     accessibility: "无障碍声明",
@@ -638,16 +638,16 @@ export const zh: I18nDictionary = {
     toggle: "切换深色模式",
   },
   home: {
-    heroEyebrow: "金融科技 · 人工智能 · 中国",
-    heroTitle: "产品组合 — 金融科技、AI 智能体、搜索与自动化。",
+    heroEyebrow: "Shakya Pranamya · AI 产品经理 · 北京",
+    heroTitle: "Shakya Pranamya（唐仲禹）— 北京 AI 产品经理。",
     heroBody:
-      "横跨金融科技、企业搜索与智能体工作流的实战系统 — 为生产环境而构建，为真实用户而设计。",
+      "常驻北京的 AI 产品经理，打造横跨金融科技、企业搜索与智能体工作流的实战系统 — 为生产环境而构建，为真实用户而设计。",
     viewProjects: "查看项目",
     letsTalk: "聊聊",
-    heroMeta: "金融科技 PM · AI PM · 中国经验 · 生态",
+    heroMeta: "AI 产品经理 · 北京 · 金融科技 · AI",
     scrollHint: "向下探索",
     summaryEyebrow: "专业摘要",
-    summaryTitle: "金融科技与 AI 产品管理，兼具中国经验。",
+    summaryTitle: "北京 AI 产品管理，兼具金融科技与中国经验。",
     fintechTitle: "金融科技",
     fintechBody:
       "支付、信贷与财富管理等领域的全链路产品管理 — 从合规到上线。",
@@ -658,12 +658,12 @@ export const zh: I18nDictionary = {
       "在中国生态中运营与合作 — 市场洞察、本地技术栈、市场进入策略。",
     projectsEyebrow: "精选项目",
     projectsTitle: "代表作品",
-    caseStudy: "案例研究",
+    caseStudy: "查看项目",
     orbLabel: "跟随指针 · 拖拽旋转",
   },
   about: {
     eyebrow: "我是谁",
-    title: "关于 Shakya",
+    title: "关于 Shakya Pranamya",
     description:
       "一份简短而真实的自述：我是谁，我的驱动力是什么，以及我的工作方式。",
     contentTitle: "内容即将上线。",
@@ -672,7 +672,7 @@ export const zh: I18nDictionary = {
     vaultLink: "进入灵感资源库（私密）",
     settingsLink: "站点设置",
     introP1:
-      "Shakya，一名横跨技术、人工智能与国际市场的产品经理，拥有在中国与全球团队协同工作的经验。我的背景融合了软件工程与产品管理，专注于将复杂的业务需求转化为切实可行的产品、战略与解决方案。我尤其关注新兴技术如何创造切实的商业价值，以及产品如何在不同市场与生态系统中被构建并规模化。",
+      "Shakya Pranamya（唐仲禹），一名常驻北京的 AI 产品经理，横跨技术、人工智能与国际市场，拥有在中国与全球团队协同工作的经验。我的背景融合了软件工程与产品管理，专注于将复杂的业务需求转化为切实可行的产品、战略与解决方案。我尤其关注新兴技术如何创造切实的商业价值，以及产品如何在不同市场与生态系统中被构建并规模化。",
     viewResume: "查看简历",
     viewProjects: "查看项目",
     achievementsEyebrow: "成就",
@@ -750,7 +750,7 @@ export const zh: I18nDictionary = {
     getInTouch: "联系我吧",
     tradingTitle: "统一交易分析",
     tradingBody:
-      "一个 TradingView 风格的工作台，聚合多个行情源并运行 MACD + RSI 分析。",
+      "一个 TradingView 风格的原型，基于本地模拟行情运行 MACD + RSI 分析，无实时行情。",
     openTrading: "打开交易台",
     exploreScreenshot: "点击截图探索",
     closePreview: "关闭预览",
@@ -848,7 +848,7 @@ export const zh: I18nDictionary = {
     tradingLabel: "交易",
     tradingTitle: "统一交易分析",
     tradingBody:
-      "一个 TradingView 风格的工作台，聚合多个行情源并运行 MACD + RSI 分析。",
+      "一个 TradingView 风格的原型，基于本地模拟行情运行 MACD + RSI 分析，无实时行情。",
     moreSoon: "更多创意即将上线。",
     agentFlowTitle: "智能体操作流",
     agentFlowBody: "将智能体随时间的精力投入可视化——蛇形操作序列与实时产出预算。",
