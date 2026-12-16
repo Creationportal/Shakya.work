@@ -37,6 +37,22 @@ export default async function ProjectsPage() {
       badge: t("projects.toneStatus"),
     },
     {
+      key: "pinger",
+      title: t("projects.pingerTitle"),
+      body: t("projects.pingerBody"),
+      href: "/projects/pinger-console",
+      cta: t("projects.openPinger"),
+      badge: t("projects.pingerStatus"),
+    },
+    {
+      key: "dsaver",
+      title: t("projects.dsaverTitle"),
+      body: t("projects.dsaverBody"),
+      href: "/projects/dsaver",
+      cta: t("projects.openDsaver"),
+      badge: t("projects.dsaverStatus"),
+    },
+    {
       key: "trading",
       title: t("projects.tradingTitle"),
       body: t("projects.tradingBody"),

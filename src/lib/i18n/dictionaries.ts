@@ -190,6 +190,22 @@ export const en: I18nDictionary = {
     toneEyebrow: "Projects · Data & research",
     toneIntro:
       "Pitch-trace shadowing for Mandarin tones: pick a drill, speak, and compare your pitch curve with the target contour. No synthesized target audio — it gets tones wrong.",
+    pingerTitle: "Pinger Console",
+    pingerBody:
+      "Simulated console for a multi-user LLM API platform — virtual keys, budgets, model permissions, suspend/revoke and reconciliation. Fictional data; not launched.",
+    openPinger: "Open console",
+    pingerStatus: "Architecture · simulated demo",
+    pingerEyebrow: "Projects · Architecture",
+    pingerIntro:
+      "Each customer gets their own login, virtual key and budget, with strict isolation. Simulate API calls, suspend or revoke keys, and reconcile gateway estimates against the upstream bill.",
+    dsaverTitle: "Dsaver",
+    dsaverBody:
+      "Interactive subscription audit — keep, review or drop each service, find zombie subscriptions, and see honest monthly and annualised savings. Sample data.",
+    openDsaver: "Open audit",
+    dsaverStatus: "Personal system · live demo",
+    dsaverEyebrow: "Projects · Personal systems",
+    dsaverIntro:
+      "Decide every subscription on evidence: last used, seats, renewal date. Monthly savings only — annual plans separate, one-offs never counted as savings.",
   },
   tts: {
     eyebrow: "AI Lab · TTS",
@@ -804,6 +820,22 @@ export const zh: I18nDictionary = {
     toneEyebrow: "项目 · 数据与研究",
     toneIntro:
       "普通话声调的音高轨迹跟读：选一道练习，开口说，把你的音高曲线与目标曲线对比。不用会读错调的合成语音。",
+    pingerTitle: "Pinger 控制台",
+    pingerBody:
+      "多用户 LLM API 平台的模拟控制台——虚拟密钥、预算、模型权限、暂停/吊销与对账。虚构数据；尚未上线。",
+    openPinger: "打开控制台",
+    pingerStatus: "架构 · 模拟演示",
+    pingerEyebrow: "项目 · 架构",
+    pingerIntro:
+      "每位客户独立登录、独立虚拟密钥、独立预算，严格隔离。模拟 API 调用、暂停或吊销密钥，并将网关估算与上游账单对账。",
+    dsaverTitle: "Dsaver",
+    dsaverBody:
+      "交互式订阅审计——逐项决定保留、待审或停掉，找出僵尸订阅，查看诚实的月度与年化节省。示例数据。",
+    openDsaver: "打开审计",
+    dsaverStatus: "个人系统 · 实时演示",
+    dsaverEyebrow: "项目 · 个人系统",
+    dsaverIntro:
+      "用证据决定每个订阅：上次使用、席位、续费日。只算月付节省——年付单独列，一次性付款永不算节省。",
   },
   tts: {
     eyebrow: "AI 实验室 · TTS",
