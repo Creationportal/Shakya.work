@@ -174,6 +174,22 @@ export const en: I18nDictionary = {
     ragBody:
       "An enterprise-search demo — paste a document, ask a question, and see retrieval rank the passages that answer it.",
     openRag: "Open RAG+",
+    teambotTitle: "TeamBot Simulator",
+    teambotBody:
+      "A safe demo of a production enterprise team assistant — simulated group chat classified live into summary, to-dos, risks and pipeline stage, with guardrails. Fictional data only.",
+    openTeambot: "Open simulator",
+    teambotStatus: "Live system · simulated demo",
+    teambotEyebrow: "Projects · Production systems",
+    teambotIntro:
+      "Watch simulated group chat become structured records: decisions, to-dos, risks and a pipeline stage that only advances on cited evidence. The production system runs on Lark; this demo uses fictional data only.",
+    toneTitle: "Mandarin Tone Companion",
+    toneBody:
+      "Speak Mandarin and see your pitch curve drawn over the target tone contour, scored per drill — built on a 474-syllable, 500-drill tone dataset. Audio stays on your device.",
+    openTone: "Open tone companion",
+    toneStatus: "Dataset + live demo",
+    toneEyebrow: "Projects · Data & research",
+    toneIntro:
+      "Pitch-trace shadowing for Mandarin tones: pick a drill, speak, and compare your pitch curve with the target contour. No synthesized target audio — it gets tones wrong.",
   },
   tts: {
     eyebrow: "AI Lab · TTS",
@@ -772,6 +788,22 @@ export const zh: I18nDictionary = {
     ragBody:
       "一个企业搜索演示——粘贴文档、提出问题，看检索如何为真正相关的段落排序。",
     openRag: "打开 RAG+",
+    teambotTitle: "TeamBot 模拟器",
+    teambotBody:
+      "生产环境企业团队助手的安全演示——模拟群聊实时分类为摘要、待办、风险与管线阶段，并带护栏。全部为虚构数据。",
+    openTeambot: "打开模拟器",
+    teambotStatus: "生产系统 · 模拟演示",
+    teambotEyebrow: "项目 · 生产系统",
+    teambotIntro:
+      "看模拟群聊如何变成结构化记录：决策、待办、风险，以及只凭引用证据推进的管线阶段。生产系统运行于飞书；本演示只用虚构数据。",
+    toneTitle: "普通话声调伙伴",
+    toneBody:
+      "说普通话，看你的音高曲线叠在目标声调曲线上并逐题评分——基于 474 音节、500 组练习的声调数据集。音频只留在你的设备上。",
+    openTone: "打开声调伙伴",
+    toneStatus: "数据集 + 实时演示",
+    toneEyebrow: "项目 · 数据与研究",
+    toneIntro:
+      "普通话声调的音高轨迹跟读：选一道练习，开口说，把你的音高曲线与目标曲线对比。不用会读错调的合成语音。",
   },
   tts: {
     eyebrow: "AI 实验室 · TTS",

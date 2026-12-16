@@ -21,6 +21,22 @@ export default async function ProjectsPage() {
 
   const PROJECTS = [
     {
+      key: "teambot",
+      title: t("projects.teambotTitle"),
+      body: t("projects.teambotBody"),
+      href: "/projects/teambot-simulator",
+      cta: t("projects.openTeambot"),
+      badge: t("projects.teambotStatus"),
+    },
+    {
+      key: "tone",
+      title: t("projects.toneTitle"),
+      body: t("projects.toneBody"),
+      href: "/projects/tone-companion",
+      cta: t("projects.openTone"),
+      badge: t("projects.toneStatus"),
+    },
+    {
       key: "trading",
       title: t("projects.tradingTitle"),
       body: t("projects.tradingBody"),
@@ -88,7 +104,7 @@ export default async function ProjectsPage() {
                 ) : (
                   <div className="flex aspect-[16/9] w-full items-center justify-center rounded-md border border-dashed border-line bg-paper text-center">
                     <span className="text-xs font-medium uppercase tracking-wider text-muted">
-                      {p.badge ? t("projects.wtPlaceholder") : t("projects.wtStatus")}
+                      {p.key === "wt" ? t("projects.wtPlaceholder") : (p.badge ?? t("projects.wtStatus"))}
                     </span>
                   </div>
                 )}
