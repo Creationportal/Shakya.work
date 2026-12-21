@@ -8,6 +8,7 @@ import SiteFooter from "@/components/SiteFooter";
 import VoiceGuide from "@/components/voice-guide/VoiceGuide";
 import VoiceAgent from "@/components/voice-agent/VoiceAgent";
 import DesignSystemProvider from "@/components/DesignSystemProvider";
+import { Analytics } from "@vercel/analytics/next";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -59,6 +60,7 @@ export default async function RootLayout({
               <main className="flex-1">{children}</main>
               <SiteFooter />
             </div>
+            <Analytics />
             <VoiceGuide />
             <VoiceAgent />
           </DesignSystemProvider>
