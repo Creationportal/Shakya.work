@@ -9,6 +9,7 @@ import VoiceGuide from "@/components/voice-guide/VoiceGuide";
 import VoiceAgent from "@/components/voice-agent/VoiceAgent";
 import DesignSystemProvider from "@/components/DesignSystemProvider";
 import { Analytics } from "@vercel/analytics/next";
+import VisitorTracker from "@/components/VisitorTracker";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -61,6 +62,7 @@ export default async function RootLayout({
               <SiteFooter />
             </div>
             <Analytics />
+            <VisitorTracker />
             <VoiceGuide />
             <VoiceAgent />
           </DesignSystemProvider>

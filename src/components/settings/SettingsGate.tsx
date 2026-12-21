@@ -5,6 +5,7 @@ import { useRouter } from "next/navigation";
 import { useTranslation } from "@/lib/i18n";
 import SettingsForm from "./SettingsForm";
 import CvAnalyticsDashboard from "./CvAnalyticsDashboard";
+import VisitorAnalyticsDashboard from "./VisitorAnalyticsDashboard";
 
 /** Gates /settings behind the admin password (checked server-side via
  *  POST /api/settings/login which sets an httpOnly cookie). */
@@ -52,6 +53,7 @@ export default function SettingsGate({ authed }: { authed: boolean }) {
         <p className="mt-3 max-w-xl text-base leading-relaxed text-muted">
           {t("settings.description")}
         </p>
+        <VisitorAnalyticsDashboard />
         <SettingsForm />
         <CvAnalyticsDashboard />
       </div>
