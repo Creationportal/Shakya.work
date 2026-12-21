@@ -10,7 +10,6 @@ const PUBLIC_ROUTES: { path: string; priority?: number; changeFrequency?: string
   { path: "/", priority: 1.0, changeFrequency: "weekly" },
   { path: "/about", priority: 0.8 },
   { path: "/ailab", priority: 0.8 },
-  { path: "/ailab/ai-rnd", priority: 0.6 },
   { path: "/ailab/projects", priority: 0.7 },
   { path: "/ailab/agents", priority: 0.6 },
   { path: "/ideas/agent-operation-flow", priority: 0.6 },

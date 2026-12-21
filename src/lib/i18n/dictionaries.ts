@@ -139,9 +139,9 @@ export const en: I18nDictionary = {
     labelRag: "retrieval",
     labelTrading: "trading",
     labelTracker: "tracker",
-    liveTitle: "AI R&D · Live modules",
+    liveTitle: "Live modules",
     liveBody:
-      "TTS, ASR and retrieval — the three live R&D studios, runnable right here without leaving the page.",
+      "TTS, ASR and retrieval — three live studios, runnable right here without leaving the page.",
   },
   projects: {
     eyebrow: "shakya.projects",
@@ -783,9 +783,9 @@ export const zh: I18nDictionary = {
     labelRag: "检索",
     labelTrading: "交易",
     labelTracker: "追踪",
-    liveTitle: "AI 研发 · 在线模块",
+    liveTitle: "在线模块",
     liveBody:
-      "TTS、ASR 与检索——三个在线研发工作室，无需跳转页面即可在此直接使用。",
+      "TTS、ASR 与检索——三个在线工作室，无需跳转页面即可在此直接使用。",
   },
   projects: {
     eyebrow: "shakya.项目",
