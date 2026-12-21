@@ -27,12 +27,12 @@ Without these, the gated routes still work (they just stay locked / show the acc
 
 1. Sign in at [vercel.com](https://vercel.com) → open the **shakya.work** project.
 2. Go to **Settings → Environment Variables**.
-3. Add two variables (values match the local `.env.local`):
+3. Add two variables (values match the local `.env.local`; never write the actual values in this repo):
 
    | Key | Value | Environments |
    |-----|-------|--------------|
-   | `ACCESS_CODE` | `12345678910` | ✅ Production · Preview · Development |
-   | `SETTINGS_PASSWORD` | `12345678910` | ✅ Production · Preview · Development |
+   | `ACCESS_CODE` | `<set in Vercel — never commit the value>` | ✅ Production · Preview · Development |
+   | `SETTINGS_PASSWORD` | `<set in Vercel — never commit the value>` | ✅ Production · Preview · Development |
 
 4. Click **Save** for each.
 5. **Redeploy — this step is mandatory.** Env variables only take effect on *new* deployments: go to **Deployments** → latest deployment → **⋯ menu → Redeploy** (or just `git push` any commit).
@@ -49,7 +49,7 @@ vercel env add SETTINGS_PASSWORD production  # paste the current password when p
 vercel redeploy --prod                       # or: vercel deploy --prod
 ```
 
-> ⚠️ The current credential is a simple numeric code — weak for a gate protecting CV/PII. Acceptable for a demo; rotate to a longer mixed value later (one-line change in `.env.local` + the same two Vercel vars).
+> ⚠️ Use a long mixed value for each credential, different for `ACCESS_CODE` and `SETTINGS_PASSWORD`. The values previously documented here were exposed in this public repo and must be treated as compromised — rotate both in Vercel and redeploy.
 
 ## Optional environment variables (activate live features)
 
