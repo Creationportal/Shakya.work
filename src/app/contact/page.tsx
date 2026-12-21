@@ -40,6 +40,21 @@ export default async function ContactPage() {
     note: t("contact.emailNote"),
   }));
 
+  if (settings.contact.wechat) {
+    CHANNELS.push({
+      label: t("contact.wechatLabel"),
+      value: settings.contact.wechat,
+      href: "weixin://",
+      note: t("contact.wechatNote"),
+    });
+  }
+  CHANNELS.push({
+    label: t("contact.museEmailLabel"),
+    value: "shakya@muse.ai",
+    href: "mailto:shakya@muse.ai",
+    note: t("contact.museEmailNote"),
+  });
+
   return (
     <div className="flex-1">
       <section className="mx-auto max-w-6xl px-5 pt-16 pb-6 md:pt-24">

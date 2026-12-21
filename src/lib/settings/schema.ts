@@ -125,7 +125,7 @@ export const DEFAULT_SETTINGS: SiteSettings = {
     emailAliases: ["shakya@agent.qq.com"],
     linkedin: "", // empty string = do not show
     phone: "+977 9840804857",
-    wechat: "",
+    wechat: "Shakyain",
     github: "",
   },
   banner: {
