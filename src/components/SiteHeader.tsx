@@ -12,6 +12,7 @@ const HEADER_NAV = [
   { key: "ailab", href: "/ailab" },
   { key: "projects", href: "/projects" },
   { key: "ideas", href: "/ideas" },
+  { key: "research", href: "/research" },
   { key: "about", href: "/about" },
   { key: "vault", href: "/vault" },
   { key: "contact", href: "/contact" },

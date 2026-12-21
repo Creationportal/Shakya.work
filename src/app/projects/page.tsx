@@ -58,6 +58,15 @@ export default async function ProjectsPage() {
       screenshot: "/projects/dsaver-screenshot.svg",
     },
     {
+      key: "shakai",
+      title: t("projects.shakaiTitle"),
+      body: t("projects.shakaiBody"),
+      href: "/projects/shak-ai",
+      cta: t("projects.openShakai"),
+      badge: t("projects.shakaiStatus"),
+      screenshot: "/projects/shak-ai-screenshot.svg",
+    },
+    {
       key: "trading",
       title: t("projects.tradingTitle"),
       body: t("projects.tradingBody"),

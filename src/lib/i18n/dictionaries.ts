@@ -11,6 +11,7 @@ export const en: I18nDictionary = {
     ailab: "AI Lab",
     projects: "Projects",
     ideas: "Ideas",
+    research: "Research",
     hub: "Hub",
     vault: "Vault",
     contact: "Contact",
@@ -206,6 +207,14 @@ export const en: I18nDictionary = {
     dsaverEyebrow: "Projects · Personal systems",
     dsaverIntro:
       "Decide every subscription on evidence: last used, seats, renewal date. Monthly savings only — annual plans separate, one-offs never counted as savings.",
+    shakaiTitle: "Shak.ai",
+    shakaiBody:
+      "Lark bot middleware for Gemini — a Flask webhook that answers chat messages as a philosophical sage. Simulated playground with the real pipeline logged; public repo.",
+    openShakai: "Open playground",
+    shakaiStatus: "Public code · live demo",
+    shakaiEyebrow: "Projects · Public code",
+    shakaiIntro:
+      "A small, honest middleware: Lark event in, verification, text extraction, Gemini with a sage system prompt, reply in chat. Try the simulated pipeline.",
   },
   tts: {
     eyebrow: "AI Lab · TTS",
@@ -273,10 +282,10 @@ export const en: I18nDictionary = {
     title: "Ideas",
     description:
       "A collection of experiments, product directions and things worth exploring.",
-    blogTitle: "Blog",
-    blogBody: "Articles and news highlights — notes from the lab and what's happening.",
-    blogArticle: "Article",
-    blogNews: "News",
+    blogTitle: "Research & Publications",
+    blogBody: "Research reports, glossaries and curated reading — the blog is gone, this is what replaced it.",
+    blogArticle: "Research",
+    blogNews: "Publication",
     simulationTitle: "Agent office simulator",
     simulationBody:
       "A live hybrid-office simulation: 16 humans and 16 AI agents share one floor through a 24/7 day/night loop.",
@@ -654,6 +663,7 @@ export const zh: I18nDictionary = {
     ailab: "AI 实验室",
     projects: "项目",
     ideas: "创意",
+    research: "研究",
     hub: "枢纽",
     vault: "资源库",
     contact: "联系",
@@ -840,6 +850,14 @@ export const zh: I18nDictionary = {
     dsaverEyebrow: "项目 · 个人系统",
     dsaverIntro:
       "用证据决定每个订阅：上次使用、席位、续费日。只算月付节省——年付单独列，一次性付款永不算节省。",
+    shakaiTitle: "Shak.ai",
+    shakaiBody:
+      "Lark 机器人 Gemini 中间件——Flask webhook 以哲学智者身份回复群聊消息。模拟演示，真实流水线逐步记录；公开仓库。",
+    openShakai: "打开演示",
+    shakaiStatus: "公开代码 · 实时演示",
+    shakaiEyebrow: "项目 · 公开代码",
+    shakaiIntro:
+      "小而诚实的中间件：Lark 事件进入、校验、提取文本、Gemini 智者提示词、群聊回复。试试模拟流水线。",
   },
   tts: {
     eyebrow: "AI 实验室 · TTS",
@@ -905,10 +923,10 @@ export const zh: I18nDictionary = {
     title: "创意",
     description:
       "实验、产品方向与值得探索的事物的集合。",
-    blogTitle: "博客",
-    blogBody: "文章与动态精选——来自实验室的笔记与正在发生的事。",
-    blogArticle: "文章",
-    blogNews: "动态",
+    blogTitle: "研究与出版",
+    blogBody: "研究报告、术语表与精选读物——博客已移除，这是它的替代。",
+    blogArticle: "研究",
+    blogNews: "出版",
     simulationTitle: "办公室模拟器",
     simulationBody:
       "一个实时的混合办公模拟：16 位人类与 16 位 AI 智能体共享同一楼层，经历 24/7 昼夜循环。",

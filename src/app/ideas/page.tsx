@@ -107,133 +107,40 @@ export default async function IdeasPage() {
         </div>
       </section>
 
-      {/* Blog — articles and news highlights */}
-      {(() => {
-        type BlogEntry = {
-          kind: "article" | "news";
-          date: string;
-          href: string;
-          title: { en: string; zh: string };
-          body: { en: string; zh: string };
-        };
-
-        const BLOG: BlogEntry[] = [
-          {
-            kind: "news",
-            date: "2026-09-04",
-            href: "/ailab",
-            title: {
-              en: "AI Lab refresh — TTS, ASR and RAG live in one place",
-              zh: "AI 实验室改版——TTS、ASR 与检索汇聚一处",
+      {/* Research & Publications — replaces the old blog */}
+      <section className="mx-auto max-w-6xl px-5 pb-24">
+        <h2 className="text-lg font-semibold tracking-tight text-ink">{t("ideas.blogTitle")}</h2>
+        <p className="mt-2 text-sm text-muted">{t("ideas.blogBody")}</p>
+        <div className="mt-5 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+          {[
+            {
+              href: "/research/dingtalk-bots", kind: t("ideas.blogArticle"), date: "2026-12-10",
+              title: lang === "zh" ? "钉钉群机器人：什么真正可行" : "DingTalk Group Bots: What Actually Works",
+              body: lang === "zh" ? "哪种机器人能接收并总结群聊、Stream 与 HTTP、90 分钟 sessionWebhook、卡片与配额。" : "Which robot type can receive and summarise group chats — Stream vs HTTP, the 90-minute sessionWebhook, cards and quotas.",
             },
-            body: {
-              en: "The three R&D studios are now embedded directly on the AI Lab page — try them without leaving it.",
-              zh: "三个研发工作室已直接嵌入 AI 实验室页面——无需跳转即可体验。",
+            {
+              href: "/research/ai-pinger-terms", kind: t("ideas.blogNews"), date: "2026-11-20",
+              title: lang === "zh" ? "AI Pinger — 500 个 AI 术语" : "AI Pinger — 500 AI Terms",
+              body: lang === "zh" ? "可搜索双语术语表：18 个类别，英文、中文、拼音与简明释义。" : "Searchable bilingual glossary: 18 categories, English, Chinese, pinyin, plain-English definitions.",
             },
-          },
-          {
-            kind: "article",
-            date: "2026-08-30",
-            href: "/ailab/ai-rnd",
-            title: {
-              en: "Designing enterprise search that answers, not lists",
-              zh: "设计能回答问题、而非罗列结果的企业搜索",
+            {
+              href: "/research/fde-field-guide", kind: t("ideas.blogNews"), date: "2026-07-01",
+              title: lang === "zh" ? "如何成为前线部署 AI 工程师" : "How To Become a Forward-Deployed AI Engineer",
+              body: lang === "zh" ? "Scaled Agents 公开指南阅读笔记——精选并注明出处。" : "Reading notes on the Scaled Agents public field guide — curated and attributed.",
             },
-            body: {
-              en: "Why chunk boundaries and overlap decide retrieval quality long before the embedding model does.",
-              zh: "为什么切分边界与重叠策略，远比向量模型更能决定检索质量。",
-            },
-          },
-          {
-            kind: "article",
-            date: "2026-08-22",
-            href: "/ailab/ai-rnd",
-            title: {
-              en: "The free-tier discipline: shipping AI without API keys",
-              zh: "免费额度纪律：不依赖 API 密钥也能上线 AI",
-            },
-            body: {
-              en: "Browser speech, keyword retrieval and graceful degradation — a product rule, not just a budget constraint.",
-              zh: "浏览器语音、关键词检索与优雅降级——这是产品原则，而不只是预算约束。",
-            },
-          },
-          {
-            kind: "news",
-            date: "2026-08-15",
-            href: "/ailab/simulation",
-            title: {
-              en: "Office Live Twin: humans and AI agents share one floor",
-              zh: "Office Live Twin：人类员工与 AI 智能体共享同一楼层",
-            },
-            body: {
-              en: "A 2D hybrid-office simulation with a 24/7 day/night loop is now live in the AI Lab.",
-              zh: "带 24/7 昼夜循环的 2D 混合办公模拟已在 AI 实验室上线。",
-            },
-          },
-          {
-            kind: "article",
-            date: "2026-08-05",
-            href: "/ailab/ai-rnd",
-            title: {
-              en: "Six voice environments, one latency budget",
-              zh: "六个语音环境，同一条延迟预算",
-            },
-            body: {
-              en: "Notes on keeping capture-to-playback round trips predictable across regions and providers.",
-              zh: "关于跨区域、跨供应商保持端到端延迟可预测的实践笔记。",
-            },
-          },
-          {
-            kind: "news",
-            date: "2026-06-30",
-            href: "/contact",
-            title: {
-              en: "WAIC 2026 Shanghai — see you there",
-              zh: "WAIC 2026 上海见",
-            },
-            body: {
-              en: "We will be at the World AI Conference in Shanghai — enterprise agents, voice automation and more.",
-              zh: "我们将参展上海世界人工智能大会——企业级智能体、语音自动化等更多内容。",
-            },
-          },
-        ];
-
-        return (
-          <section className="mx-auto max-w-6xl px-5 pb-24">
-            <h2 className="text-lg font-semibold tracking-tight text-ink">
-              {t("ideas.blogTitle")}
-            </h2>
-            <p className="mt-2 text-sm text-muted">{t("ideas.blogBody")}</p>
-            <div className="mt-5 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
-              {BLOG.map((post) => (
-                <Link
-                  key={post.title.en}
-                  href={post.href}
-                  className="group flex flex-col rounded-lg border border-line bg-surface p-6 transition-colors hover:border-accent"
-                >
-                  <span className="flex items-center gap-2 text-[10px] font-semibold uppercase tracking-wider text-accent">
-                    {post.kind === "article"
-                      ? t("ideas.blogArticle")
-                      : t("ideas.blogNews")}
-                    <span className="font-normal normal-case tracking-normal text-muted">
-                      · {post.date}
-                    </span>
-                  </span>
-                  <h3 className="mt-2 text-base font-semibold leading-snug text-ink">
-                    {post.title[lang]}
-                  </h3>
-                  <p className="mt-2 flex-1 text-sm leading-relaxed text-muted">
-                    {post.body[lang]}
-                  </p>
-                  <span className="mt-4 inline-block text-sm text-accent group-hover:underline">
-                    {t("ailab.open")} →
-                  </span>
-                </Link>
-              ))}
-            </div>
-          </section>
-        );
-      })()}
+          ].map((post) => (
+            <Link key={post.href} href={post.href} className="group flex flex-col rounded-lg border border-line bg-surface p-6 transition-colors hover:border-accent">
+              <span className="flex items-center gap-2 text-[10px] font-semibold uppercase tracking-wider text-accent">
+                {post.kind}
+                <span className="font-normal normal-case tracking-normal text-muted">· {post.date}</span>
+              </span>
+              <h3 className="mt-2 text-base font-semibold leading-snug text-ink">{post.title}</h3>
+              <p className="mt-2 flex-1 text-sm leading-relaxed text-muted">{post.body}</p>
+              <span className="mt-4 inline-block text-sm text-accent group-hover:underline">{t("ailab.open")} →</span>
+            </Link>
+          ))}
+        </div>
+      </section>
     </div>
   );
 }
