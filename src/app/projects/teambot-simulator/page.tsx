@@ -1,3 +1,4 @@
+import Image from "next/image";
 import PageIntro from "@/components/PageIntro";
 import TeamBotSimulator from "@/components/projects/TeamBotSimulator";
 import { getLang, translate } from "@/lib/i18n/server";
@@ -25,6 +26,9 @@ export default async function TeamBotSimulatorPage() {
         description={t("projects.teambotIntro")}
       />
       <TeamBotSimulator lang={lang === "zh" ? "zh" : "en"} />
+      <div className="mx-auto max-w-6xl px-5 pb-8">
+        <Image src="/projects/teambot-simulator.svg" alt="TeamBot Simulator artwork — team messages sorted into summary, to-dos, risks and pipeline" width={1600} height={900} priority unoptimized className="aspect-[21/9] w-full rounded-xl border border-line object-cover" />
+      </div>
     </div>
   );
 }

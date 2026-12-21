@@ -1,3 +1,4 @@
+import Image from "next/image";
 import PageIntro from "@/components/PageIntro";
 import PingerConsole from "@/components/projects/PingerConsole";
 import { getLang, translate } from "@/lib/i18n/server";
@@ -21,6 +22,9 @@ export default async function PingerConsolePage() {
     <div>
       <PageIntro eyebrow={t("projects.pingerEyebrow")} title={t("projects.pingerTitle")} description={t("projects.pingerIntro")} />
       <PingerConsole lang={lang === "zh" ? "zh" : "en"} />
+      <div className="mx-auto max-w-6xl px-5 pb-8">
+        <Image src="/projects/pinger-console.svg" alt="Pinger Console artwork — customer virtual keys routed through a secure gateway to AI models" width={1600} height={900} priority unoptimized className="aspect-[21/9] w-full rounded-xl border border-line object-cover" />
+      </div>
     </div>
   );
 }

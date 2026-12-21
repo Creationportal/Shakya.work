@@ -20,7 +20,7 @@ export const en: I18nDictionary = {
     toggleLanguage: "Switch language",
   },
   footer: {
-    rights: "© {year} Shakya Pranamya. All rights reserved.",
+    rights: "© {year} Shakya. All rights reserved.",
     privacy: "Privacy",
     terms: "Terms",
     accessibility: "Accessibility",
@@ -31,8 +31,8 @@ export const en: I18nDictionary = {
     toggle: "Toggle dark mode",
   },
   home: {
-    heroEyebrow: "Shakya Pranamya · AI Product Manager · Beijing",
-    heroTitle: "Shakya Pranamya — AI Product Manager in Beijing.",
+    heroEyebrow: "Shakya · AI Product Manager · Beijing",
+    heroTitle: "Shakya — AI Product Manager in Beijing.",
     heroBody:
       "AI Product Manager based in Beijing, building real-world systems across fintech, enterprise search and agent workflows — built for production, designed for people.",
     viewProjects: "View projects",
@@ -57,7 +57,7 @@ export const en: I18nDictionary = {
   },
   about: {
     eyebrow: "Who I Am",
-    title: "About Shakya Pranamya",
+    title: "About Shakya",
     description:
       "A short, honest account of who I am, what drives me, and how I work.",
     contentTitle: "Content coming soon.",
@@ -66,7 +66,7 @@ export const en: I18nDictionary = {
     vaultLink: "Access the Ideas Vault (private)",
     settingsLink: "Site settings",
     introP1:
-      "Shakya Pranamya, an AI product manager based in Beijing, working at the intersection of technology, AI, and international markets, with experience working across China and global teams. My background combines software engineering and product management, with a focus on turning complex business needs into practical products, strategies, and solutions. I’m particularly interested in how emerging technologies can create meaningful business value and how products can be built and scaled across different markets and ecosystems.",
+      "Shakya, an AI product manager based in Beijing, working at the intersection of technology, AI, and international markets, with experience working across China and global teams. My background combines software engineering and product management, with a focus on turning complex business needs into practical products, strategies, and solutions. I’m particularly interested in how emerging technologies can create meaningful business value and how products can be built and scaled across different markets and ecosystems.",
     viewResume: "View Resume",
     viewProjects: "View Projects",
     achievementsEyebrow: "Achievements",

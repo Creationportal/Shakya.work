@@ -69,13 +69,13 @@ export interface SiteSettings {
 
 export const DEFAULT_SETTINGS: SiteSettings = {
   site: {
-    name: "Shakya Pranamya",
+    name: "Shakya",
     nameZh: "Shakya 唐仲禹",
     tagline: "Fintech · AI · China",
     taglineZh: "金融科技 · 人工智能 · 中国",
     metaTitle: "Shakya.work",
     metaDescription:
-      "Shakya Pranamya — AI Product Manager based in Beijing. Fintech & AI product management, technical and ecosystem expertise with China know-how. AI projects you can use, an interactive CV, and a private portal for recruiters and clients.",
+      "Shakya — AI Product Manager based in Beijing. Fintech & AI product management, technical and ecosystem expertise with China know-how. AI projects you can use, an interactive CV, and a private portal for recruiters and clients.",
   },
   design: {
     accent: "#7c3aed",
@@ -90,7 +90,7 @@ export const DEFAULT_SETTINGS: SiteSettings = {
   },
   home: {
     heroTitle: {
-      en: "Shakya Pranamya — AI Product Manager in Beijing.",
+      en: "Shakya — AI Product Manager in Beijing.",
       zh: "Shakya Pranamya（唐仲禹）— 北京 AI 产品经理。",
     },
     heroBody: {

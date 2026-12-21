@@ -4,6 +4,7 @@ import ProjectScreenshot from "@/components/projects/ProjectScreenshot";
 import { getLang, translate } from "@/lib/i18n/server";
 import { pageMeta } from "@/lib/seo";
 
+
 export async function generateMetadata() {
   const lang = await getLang();
   return pageMeta(lang, {
@@ -27,6 +28,7 @@ export default async function ProjectsPage() {
       href: "/projects/teambot-simulator",
       cta: t("projects.openTeambot"),
       badge: t("projects.teambotStatus"),
+      screenshot: "/projects/teambot-simulator.svg",
     },
     {
       key: "tone",
@@ -35,6 +37,7 @@ export default async function ProjectsPage() {
       href: "/projects/tone-companion",
       cta: t("projects.openTone"),
       badge: t("projects.toneStatus"),
+      screenshot: "/projects/tone-companion.svg",
     },
     {
       key: "pinger",
@@ -43,6 +46,7 @@ export default async function ProjectsPage() {
       href: "/projects/pinger-console",
       cta: t("projects.openPinger"),
       badge: t("projects.pingerStatus"),
+      screenshot: "/projects/pinger-console.svg",
     },
     {
       key: "dsaver",
@@ -51,6 +55,7 @@ export default async function ProjectsPage() {
       href: "/projects/dsaver",
       cta: t("projects.openDsaver"),
       badge: t("projects.dsaverStatus"),
+      screenshot: "/projects/dsaver.svg",
     },
     {
       key: "trading",
@@ -67,6 +72,7 @@ export default async function ProjectsPage() {
       href: "/vault",
       cta: t("projects.openWt"),
       badge: t("projects.wtStatus"),
+      screenshot: "/projects/wt-milestone-tracker.svg",
     },
   ];
 

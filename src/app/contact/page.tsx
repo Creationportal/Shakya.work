@@ -7,9 +7,9 @@ import { getSettings } from "@/lib/settings/store";
 export async function generateMetadata() {
   const lang = await getLang();
   return pageMeta(lang, {
-    title: { en: "Contact Shakya Pranamya", zh: "联系 Shakya Pranamya" },
+    title: { en: "Contact Shakya", zh: "联系 Shakya Pranamya" },
     description: {
-      en: "Get in touch with Shakya Pranamya, AI Product Manager based in Beijing, for AI product, fintech or partnership work — email, social links and a direct message form.",
+      en: "Get in touch with Shakya, AI Product Manager based in Beijing, for AI product, fintech or partnership work — email, social links and a direct message form.",
       zh: "与常驻北京的 AI 产品经理 Shakya Pranamya 联系，洽谈 AI 产品、金融科技或合作——邮箱、社交链接与留言表单。",
     },
   });

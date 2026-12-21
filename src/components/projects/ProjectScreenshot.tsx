@@ -78,6 +78,7 @@ export default function ProjectScreenshot({
           height={540}
           className="h-auto w-full object-cover transition-transform duration-500 group-hover:scale-[1.02]"
           priority
+          unoptimized={src.endsWith(".svg")}
         />
         <span className="pointer-events-none absolute bottom-3 right-3 rounded-full border border-line/80 bg-paper/90 px-3 py-1 text-[10px] font-medium uppercase tracking-wider text-muted shadow-sm backdrop-blur">
           {label}
@@ -109,6 +110,7 @@ export default function ProjectScreenshot({
             height={810}
             onClick={(e) => e.stopPropagation()}
             className="max-h-[85vh] w-auto max-w-full rounded-lg border border-line shadow-xl"
+            unoptimized={src.endsWith(".svg")}
           />
         </div>
       )}
