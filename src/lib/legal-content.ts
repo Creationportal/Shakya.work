@@ -24,7 +24,7 @@ export const legalContent: Record<"privacy" | "terms" | "accessibility", {
       eyebrow: "Legal",
       title: "Privacy Policy",
       lede: "Plain-language details on what data this site collects, why, who it is shared with, and your rights.",
-      updated: "Last updated: 27 August 2026",
+      updated: "Last updated: 22 December 2026",
       sections: [
         {
           title: "Overview",
@@ -37,6 +37,10 @@ export const legalContent: Record<"privacy" | "terms" | "accessibility", {
         {
           title: "Why I collect it",
           body: "The contact-form name and email let me reply to your message. Vault-access requests let me vet and issue codes to recruiters and clients. CV-page analytics help me understand interest in the private resume and are never used to identify or track individuals outside the site. Server logs help me keep the site running and defend against abuse. Google Fonts delivers the typography that makes the site readable.",
+        },
+        {
+          title: "Visitor counters",
+          body: "Two privacy-friendly counters record aggregate visits: Vercel Web Analytics (cookieless, aggregate page-view statistics provided by my hosting platform) and a first-party counter I operate myself. The first-party counter records only the page path, the referring site's hostname, an anonymous random visitor ID stored in your browser, and a timestamp — no IP address, no fingerprinting, and admin pages are excluded. Counts are used only to understand which pages are read.",
         },
         {
           title: "Who I share it with",
@@ -62,7 +66,7 @@ export const legalContent: Record<"privacy" | "terms" | "accessibility", {
       eyebrow: "法律",
       title: "隐私政策",
       lede: "用通俗语言说明本站收集哪些数据、为什么收集、与谁共享，以及你的权利。",
-      updated: "最后更新：2026 年 8 月 27 日",
+      updated: "最后更新：2026 年 12 月 22 日",
       sections: [
         {
           title: "概述",
@@ -75,6 +79,10 @@ export const legalContent: Record<"privacy" | "terms" | "accessibility", {
         {
           title: "收集目的",
           body: "联系表单中的姓名和邮箱用于回复你的留言。资源库访问申请用于向招聘方与客户审核并发放访问码。简历页分析数据用于了解私密简历的访问兴趣，不会用于在本站之外识别或追踪个人。服务器日志用于保障站点稳定运行并防御滥用。Google Fonts 用于提供清晰、可读的页面排版。",
+        },
+        {
+          title: "访客计数",
+          body: "本站使用两个注重隐私的计数工具记录聚合访问数据：Vercel Web Analytics（无 Cookie，由托管平台提供的聚合页面浏览统计），以及我自行运营的第一方计数器。第一方计数器仅记录页面路径、来源站点的主机名、保存在你浏览器中的匿名随机访客 ID 和时间戳——不记录 IP 地址，不做浏览器指纹识别，且不统计管理页面。计数仅用于了解哪些页面被阅读。",
         },
         {
           title: "与谁共享",

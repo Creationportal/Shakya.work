@@ -13,6 +13,7 @@ export async function generateMetadata() {
       en: "A direct contact channel for VIP clients and partners of Shakya — priority replies for collaboration and enterprise AI work.",
       zh: "面向 Shakya 的 VIP 客户与合作伙伴的直接联系通道——合作与企业级 AI 需求优先回复。",
     },
+    robots: { index: false, follow: false },
   });
 }
 

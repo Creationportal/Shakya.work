@@ -52,7 +52,16 @@ export default function TradingDashboard() {
   const { lang } = useLanguage();
   const [provider, setProvider] = useState<Provider>("binance");
   const [symbol, setSymbol] = useState<string>("BTC/USDT");
-  const [candles, setCandles] = useState<Candle[]>([]);
+  // Seed initial simulated candles so first paint (and SSR) shows real
+  // simulated values instead of $0.00 / zeroed indicators. Fixed end time
+  // keeps server and client renders identical; the effect below reseeds
+  // with current time on mount and on provider/symbol change.
+  const [candles, setCandles] = useState<Candle[]>(() => {
+    const meta = SYMBOLS["BTC/USDT"];
+    const seed = providerSeed("binance", "BTC/USDT");
+    const start = meta.basePrice * (0.9 + (seed % 200) / 1000);
+    return generateCandles(200, start, 1_700_000_000_000, 60_000, seed);
+  });
 
   const priceRef = useRef<HTMLCanvasElement | null>(null);
   const macdRef = useRef<HTMLCanvasElement | null>(null);
