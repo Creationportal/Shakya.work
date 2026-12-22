@@ -16,6 +16,14 @@ export async function generateMetadata() {
 
 const ITEMS = [
   {
+    href: "/research/langbot-24-7", kind: { en: "Article", zh: "文章" }, date: "2026-12-22",
+    title: { en: "The Bot That Never Sleeps (Almost)", zh: "永不睡觉的机器人（就快了）" },
+    body: {
+      en: "Building a 24/7 Lark bot with self-hosted LangBot — a verified skeleton in an afternoon, secrets deferred until the system is proven, evidence at every batch.",
+      zh: "用自托管 LangBot 搭建 24/7 Lark 机器人——一个下午搭出已验证的骨架，密钥推迟到系统被证明之后，每一步都要证据。",
+    },
+  },
+  {
     href: "/research/dingtalk-bots", kind: { en: "Research report", zh: "研究报告" }, date: "2026-12-10",
     title: { en: "DingTalk Group Bots: What Actually Works", zh: "钉钉群机器人：什么真正可行" },
     body: {
