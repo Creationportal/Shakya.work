@@ -17,9 +17,14 @@ export default async function SkillsPage() {
   const lang = await getLang();
   const t = (k: string) => translate(k, lang);
 
-  // The Technical card is intentionally hidden until it has real content —
-  // never ship empty "—" placeholder bullets.
   const GROUPS = [
+    {
+      name: t("skills.technical"),
+      items:
+        lang === "zh"
+          ? ["TypeScript / Next.js", "Python", "大模型 API 与智能体", "飞书 / 钉钉机器人", "SQL 与数据分析", "Git / GitHub", "Vercel 部署"]
+          : ["TypeScript / Next.js", "Python", "LLM APIs & agents", "Lark / DingTalk bots", "SQL & data", "Git / GitHub", "Vercel deployment"],
+    },
     {
       name: t("skills.management"),
       items: [
@@ -44,7 +49,7 @@ export default async function SkillsPage() {
         description={t("skills.description")}
       />
       <section className="mx-auto max-w-6xl px-5 pb-20">
-        <div className="grid gap-6 sm:grid-cols-2">
+        <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
           {GROUPS.map((g) => (
             <div
               key={g.name}

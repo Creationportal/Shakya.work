@@ -37,7 +37,7 @@ export default async function ContactPage() {
           : t("contact.emailAliasLabel"),
     value: email,
     href: "mailto:" + email,
-    note: t("contact.emailNote"),
+    note: t(i === 0 ? "contact.emailNote" : i === 1 ? "contact.emailSecondaryNote" : "contact.emailAliasNote"),
   }));
 
   if (settings.contact.wechat) {

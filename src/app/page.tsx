@@ -9,6 +9,10 @@ import { getSettings } from "@/lib/settings/store";
 export async function generateMetadata() {
   const lang = await getLang();
   return {
+    title:
+      lang === "zh"
+        ? "Shakya 唐仲禹 — 北京 AI 产品经理"
+        : "Shakya — AI Product Manager in Beijing",
     description:
       lang === "zh"
         ? "Shakya —— 兼具中国经验的金融科技与 AI 产品管理。交互式 AI 演示、智能体办公室模拟、交易实验室，以及面向招聘方与客户的私有入口。"

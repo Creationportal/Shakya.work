@@ -78,7 +78,7 @@ export default async function ProjectsPage() {
       key: "wt",
       title: t("projects.wtTitle"),
       body: t("projects.wtBody"),
-      href: "/vault",
+      href: "/vault?for=wt",
       cta: t("projects.openWt"),
       badge: t("projects.wtStatus"),
     },

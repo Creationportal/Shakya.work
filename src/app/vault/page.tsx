@@ -13,7 +13,8 @@ export async function generateMetadata() {
   };
 }
 
-export default async function VaultPage() {
+export default async function VaultPage({ searchParams }: { searchParams: Promise<{ for?: string }> }) {
+  const { for: forParam } = await searchParams;
   const cookieStore = await cookies();
   const granted = cookieStore.get("portal_access")?.value === "granted";
   const lang = await getLang();
@@ -36,6 +37,11 @@ export default async function VaultPage() {
       <p className="mt-4 max-w-2xl text-lg text-muted">
         {t("vault.publicBody")}
       </p>
+      {forParam === "wt" && (
+        <p className="mt-3 max-w-2xl rounded-lg border border-line bg-surface px-4 py-3 text-sm text-muted">
+          {t("vault.wtContext")}
+        </p>
+      )}
 
       <div className="mt-10 grid gap-10 md:grid-cols-2">
         <div>

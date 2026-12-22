@@ -101,9 +101,10 @@ export default async function IdeasPage() {
               </div>
             </Link>
           ))}
-          <div className="flex flex-col justify-center rounded-lg border border-dashed border-line bg-surface p-6 text-center text-sm text-muted">
-            <p>{t("ideas.moreSoon")}</p>
-          </div>
+          <Link href="/research" className="group flex flex-col justify-center rounded-lg border border-line bg-surface p-6 text-center text-sm transition-colors hover:border-accent">
+            <p className="font-medium text-ink">{t("ideas.moreSoon")} →</p>
+            <p className="mt-2 text-muted">{t("ideas.blogBody")}</p>
+          </Link>
         </div>
       </section>
 
